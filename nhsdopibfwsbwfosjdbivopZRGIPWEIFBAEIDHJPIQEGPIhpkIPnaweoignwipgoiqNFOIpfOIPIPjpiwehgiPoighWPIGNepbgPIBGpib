@@ -649,3 +649,10 @@ getgenv().setrenderproperty = function(obj, prop, val)
     assert(getgenv().isrenderobj(obj), "Object must be a Drawing", 3)
     obj[prop] = val
 end
+
+local seconds = 0
+
+while task.wait(1) do
+    seconds += 1
+    print("alive : " .. seconds)
+end
